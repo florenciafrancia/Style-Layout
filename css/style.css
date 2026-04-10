@@ -1,0 +1,25 @@
+body{
+    background-color:#f0f2f5;
+    margin:10px;
+}
+
+section{
+    padding-top: 10px;
+    width: 90%;
+}
+
+a{
+    background-color: rgb(18, 32, 137);
+    text-decoration: none;
+    color: aliceblue;
+    border-radius: 10px;
+    display: inline-block;
+    text-align: center;
+    width: 100px;
+    height: 30px;
+    line-height: 30px;
+}
+
+span{
+    background-color: white;
+}
